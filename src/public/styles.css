@@ -1,0 +1,192 @@
+/*Pallet:
+https://www.pinterest.com/pin/coffee-color-palette-for-designers--844493673724274/
+*/
+
+body {
+    background-color: #2D0C05;
+}
+
+body > *:not(nav, footer) {
+
+    margin-left: 15vw;
+
+}
+
+nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 15vw;
+    background-color: #f8f8f8;
+    float: left;
+    display: inline;
+
+}
+
+nav div {
+    width: 15vw;
+
+}
+
+nav input {
+    width: 10vw;
+}
+
+
+header h1 {
+    width: 100%;
+    color: #C5B5A6;
+    -webkit-text-stroke-width: 0.002em;
+    -webkit-text-stroke-color: #040202;
+    text-align: center;
+    font-size: clamp(1rem, 4vw, 10rem);
+    
+}
+
+nav img {
+    width: 15vw;
+    height: 15vw;
+}
+
+header a {
+    text-decoration: none;
+    color: #C5B5A6;
+    -webkit-text-stroke-width: 0.002em;
+    -webkit-text-stroke-color: #040202;
+    text-align: center;
+    font-size: clamp(1rem, 4vw, 10rem);
+}
+
+nav a {
+    text-decoration: none;
+    color: #040202;
+    -webkit-text-stroke-width: 0.002em;
+    -webkit-text-stroke-color: #C5B5A6;
+    font-size: 2.5vw;
+}
+
+
+header > a > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    width: 100%;
+    right: 0vh;
+    top: 0vh;
+}
+
+#results {
+    visibility: hidden;
+}
+
+main {
+    float: left;
+    display: inline;
+    padding: 1.25vw;
+    color: #C5B5A6;
+    -webkit-text-stroke-width: 0.002em;
+    -webkit-text-stroke-color: #040202;
+    width: 81vw;
+    margin-left: 15vw;
+}
+
+main a {
+    color: inherit;
+}
+
+#home_img_div {
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+}
+
+#home_img {
+    height: 20vw;
+    width: 19.4722222222vw;
+}
+
+h3 {
+    width: 100%;
+    text-decoration: underline overline;
+    text-align: center;
+
+}
+menu {
+    width: 96%;
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    padding: 2%;
+    border-width: 0.27em;
+    border-color: #C5B5A6;
+    border-style: double;
+}
+
+menu li {
+    display: inline-block;
+    width: 100%;
+    justify-content: space-between;
+    padding-right: 0.5vw;
+}
+
+menu div {
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    width: 100%;
+}
+
+menu span {
+    margin-left: 5%;
+    margin-right: 5%;
+
+}
+
+footer{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 3vh;
+    width: 100vw;
+    background-color: #f8f8f8;
+}
+
+#cup {
+    position: absolute;
+    left: 0;
+    bottom: 3vh;
+    background-color: #f8f8f8;
+    height: 12vh;
+    width: 30vw;
+}
+
+#coffee {
+    background-color: #2D0C05;
+    height: 12vh;
+    width: 30vw;
+    border-radius: 0 0 0 12vh;
+}
+
+#results {
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    width: 100%;
+}
+
+#results td {
+
+    padding-left: 1vw;
+    padding-right: 1vw;
+
+}

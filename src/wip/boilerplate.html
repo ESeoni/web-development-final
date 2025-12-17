@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Is it perfectly roasted or is it totally burnt? You decide at Roast-My.coffee!">
+        <title>Roast-My.Coffee</title>
+        <link rel="stylesheet" href="styles.css">
+        <script src="./app.js" defer></script>
+        <link rel="icon" type="image/jpeg" href="favicon.jpg">
+    </head>
+    <body>
+        <header>
+            <a href="index.html"><div><h1>Roast-My.Coffee</h1></div></a>
+        </header>
+        <nav>
+            <a href="index.html"><img src="favicon.jpg"></a>
+            <div>
+                <form name="searchForm" id="searchForm" method="GET">
+                    <input type="search" name="search" id="search" placeholder="Search...">
+                    <button name="submit" type="submit">Go</button>
+                </form>
+            </div>
+            <a href="index.html"><div>Home</div></a>
+            <a href="hot_coffee.html"><div>Hot Coffee</div></a>
+            <a href="new_cafe.html"><div>New Cafe</div></a>
+        </nav>
+        <main>
+           <forum name="loginForm" id="loginForm">
+                    <label for="username">Username:</label>
+                    <input type="text" name="username" id="username">
+                    <label for="password">Password:</label>
+                    <input type="password" name="password" id="password">
+                    <button type="submit">Login</button>
+            </forum>
+            <table id="searchResults" visibility="hidden">
+                
+            </table>
+        </main>
+        <div id="cup">
+            <div id="coffee"></div>
+        </div>
+        <footer>
+            <p></p>
+        </footer>
+    </body>
+</html>

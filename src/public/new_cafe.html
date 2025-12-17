@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Is it perfectly roasted or is it totally burnt? You decide at Roast-My.coffee!">
+        <title>Roast-My.Coffee</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="icon" type="image/jpeg" href="favicon.jpg">
+        <script src="app.js" defer></script>
+        <script src="new_cafe.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <a href="index.html"><div><h1>Roast-My.Coffee</h1></div></a>
+        </header>
+        <nav>
+            <a href="index.html"><img src="favicon.jpg"></a>
+            <div>
+                <form name="searchForm" id="searchForm" method="GET">
+                    <input type="search" name="search" id="search" placeholder="Search...">
+                    <button name="submit" type="submit">Go</button>
+                </form>
+            </div>
+            <a href="index.html"><div>Home</div></a>
+            <a href="hot_coffee.html"><div>Hot Coffee</div></a>
+            <a href="new_cafe.html"><div>New Caf&eacute;</div></a>
+        </nav>
+        <main>
+            <h1>New Caf&eacute;</h1>
+            <p>Your favorite roast host not listed yet? Add them here!</p>
+            <section>
+                <form id="newCafeForm">
+                    <fieldset>
+                        <legend>Cafe Information</legend>
+                        <label for="cafe_name">Caf&eacute; Name:</label>
+                        <input type="text" id="cafe_name" name="cafe_name" required>
+                        <label for="websiteURL">Website URL:</label>
+                        <input type="url" id="website_url" name="website_url">
+                    </fieldset>
+                    <br>
+                    <fieldset>
+                        <legend>Location:</legend>
+                        <label for="street_Address">Street:</label>
+                        <input type="text" id="street_address" name="street_address">
+                        <label for="city">City:</label>
+                        <input type="text" id="city" name="city">
+                        <label for="state_territory">State:</label>
+                        <select id="state_territory" name="state_territory">
+                            <option value="AL">Alabama</option>
+                            <option value="AK">Alaska</option>
+                            <option value="AZ">Arizona</option>
+                            <option value="AR">Arkansas</option>
+                            <option value="CA">California</option>
+                            <option value="CO">Colorado</option>
+                            <option value="CT">Connecticut</option>
+                            <option value="DE">Delaware</option>
+                            <option value="DC">District of Columbia</option>
+                            <option value="FL">Florida</option>
+                            <option value="GA">Georgia</option>
+                            <option value="HI">Hawaii</option>
+                            <option value="ID">Idaho</option>
+                            <option value="IL">Illinois</option>
+                            <option value="IN">Indiana</option>
+                            <option value="IA">Iowa</option>
+                            <option value="KS">Kansas</option>
+                            <option value="KY">Kentucky</option>
+                            <option value="LA">Louisiana</option>
+                            <option value="ME">Maine</option>
+                            <option value="MD">Maryland</option>
+                            <option value="MA">Massachusetts</option>
+                            <option value="MI">Michigan</option>
+                            <option value="MN">Minnesota</option>
+                            <option value="MS">Mississippi</option>
+                            <option value="MO">Missouri</option>
+                            <option value="MT">Montana</option>
+                            <option value="NE">Nebraska</option>
+                            <option value="NV">Nevada</option>
+                            <option value="NH">New Hampshire</option>
+                            <option value="NJ">New Jersey</option>
+                            <option value="NM">New Mexico</option>
+                            <option value="NY">New York</option>
+                            <option value="NC">North Carolina</option>
+                            <option value="ND">North Dakota</option>
+                            <option value="OH">Ohio</option>
+                            <option value="OK">Oklahoma</option>
+                            <option value="OR">Oregon</option>
+                            <option value="PA">Pennsylvania</option>
+                            <option value="PR">Puerto Rico</option>
+                            <option value="RI">Rhode Island</option>
+                            <option value="SC">South Carolina</option>
+                            <option value="SD">South Dakota</option>
+                            <option value="TN">Tennessee</option>
+                            <option value="TX">Texas</option>
+                            <option value="UT">Utah</option>
+                            <option value="VT">Vermont</option>
+                            <option value="VA">Virginia</option>
+                            <option value="VI">Virgin Islands</option>
+                            <option value="WA">Washington</option>
+                            <option value="WV">West Virginia</option>
+                            <option value="WI">Wisconsin</option>
+                            <option value="WY">Wyoming</option>
+                        </select>
+                        <input type="text" id="zip_code" name="zip_code" placeholder="Zip/Postal Code" maxlength="10" pattern="^\d{5}(?:-\d{4})?$">
+                    </fieldset>
+                    <br>
+                    <!-- Menu fields will be dynamically added here. Square bracket notation learned from: https://github.com/autoNumeric/autoNumeric/issues/118 -->
+                    <fieldset id="menu">
+                        <legend>Menu</legend>
+                        <label name="name_label[]">Item Name:</label>
+                        <input type="text" name="items[]">
+                        <label>Item Price:</label>
+                        <input type="number" name="prices[]" step="0.01" min="0" >
+                    </fieldset>
+                    <br>
+                    <button type="submit">Add Caf&eacute;</button>
+                </form>
+            </section>
+        </main>
+        <div id="cup">
+            <div id="coffee"></div>
+        </div>
+        <footer>
+            <p></p>
+        </footer>
+    </body>
+</html>
